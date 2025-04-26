@@ -32,6 +32,7 @@ Le Cercle du Collectif assure la gouvernance stratégique, la coordination des r
 > Une tension est un écart entre la situation actuelle et un potentiel de ce qui pourrait être.
 
 Chaque rôle de l'organisation peut soulever des tensions. Une tension sert à changer quelque chose dans l'organisation.
+[Soulever une tension](https://airtable.com/app5HC84o3Z4Z9ijk/pagCNDIxOM09VCEgB/form)
 
 # Les réunions
 ## Les réunions de triage
