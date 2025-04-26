@@ -5,7 +5,10 @@ Le système évoluera au fur et à mesure. L'apprentissage se fera au fur et à 
 Afin d'y répondre, chaque personne est en droit d'ajouter une question (même si elle a déjà été posée) au moyen d'une issue. Le rôle adéquat y répondra assez rapidement.
 
 # Les rôles par défaut
-## Leader de cercle
+- [Leader de cercle](https://github.com/holacracyone/Holacracy-Constitution-5.0-FRENCH/blob/main/Holacracy-Constitution.md#14-leader-de-cercle)
+- [Facilitateur](https://github.com/holacracyone/Holacracy-Constitution-5.0-FRENCH/blob/main/Holacracy-Constitution.md#135-r%C3%B4les-de-facilitateur-et-de-secr%C3%A9taire)
+- [Secréataire](https://github.com/holacracyone/Holacracy-Constitution-5.0-FRENCH/blob/main/Holacracy-Constitution.md#135-r%C3%B4les-de-facilitateur-et-de-secr%C3%A9taire)
+
 ### Raison d'être
 Le leader de cercle est responsable de l'alignement stratégique du cercle. Ce rôle n’est pas une position de pouvoir au sens traditionnel, mais plutôt une fonction de guidance et de direction. Le leader s'assure que le cercle fonctionne bien, mais ne prend pas de décisions unilatérales.
 
