@@ -34,5 +34,10 @@ Le Cercle du Collectif assure la gouvernance stratégique, la coordination des r
 Chaque rôle de l'organisation peut soulever des tensions. Une tension sert à changer quelque chose dans l'organisation.
 
 # Les réunions
-- [Réunion de triage](https://github.com/ytreza-dev/holacracy-ytreza-dev/blob/main/holacracie-m_igi19-carte-triage-hd.pdf)
-- [Réunion de gouvernance](https://github.com/ytreza-dev/holacracy-ytreza-dev/blob/main/holacracie-m_igi19-cartes-gouvernance-hd.pdf)
+## Les réunions de triage
+Elles servent à traiter les tensions. Elles auront lieu une fois par semaine et ne sont pas obligatoires.
+[Déroulé de la réunion](https://github.com/ytreza-dev/holacracy-ytreza-dev/blob/main/holacracie-m_igi19-carte-triage-hd.pdf)
+
+## Les réunions de gouvernance
+Elles servent à définir les politiques et stratégies organisationnelles. On peut les organiser une fois par mois ou au besoin.
+[Déroulé de la réunion](https://github.com/ytreza-dev/holacracy-ytreza-dev/blob/main/holacracie-m_igi19-cartes-gouvernance-hd.pdf)
