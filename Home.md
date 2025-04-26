@@ -13,6 +13,7 @@ Le leader de cercle est responsable de l'alignement stratégique du cercle. Ce r
 Responsabilités principales :
 - Maintenir la vision stratégique du cercle : Le leader veille à ce que les décisions prises par le cercle restent alignées avec les objectifs globaux de l'organisation.
 - Soutenir l’efficacité du cercle : Le leader de cercle aide à maintenir l'harmonie et à résoudre les tensions entre les rôles.
+- Affecter les rôles
 
 ## Secrétaire
 ### Raison d'être
