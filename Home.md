@@ -21,3 +21,17 @@ Le Cercle du Collectif assure la gouvernance stratégique, la coordination des r
 - Cohésion interne : Bien-être et culture du collectif.
 - Création et répartition des rôles
 - Création et répartition des cercles
+
+### Domaine
+- Linkedin (page du collectif)
+- Discord
+- Github
+- Infomaniak (gestion des noms de domaine)
+
+# Les tensions
+> Une tension est un écart entre la situation actuelle et un potentiel de ce qui pourrait être.
+
+Chaque rôle de l'organisation peut soulever des tensions. Une tension sert à changer quelque chose dans l'organisation.
+
+# Les réunions
+## Réunion de triage
