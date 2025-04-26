@@ -14,13 +14,10 @@ Afin d'y répondre, chaque personne est en droit d'ajouter une question (même s
 ## Cercle du collectif
 
 ### Raison d'être
-Le Cercle du Collectif assure la gouvernance stratégique, la coordination des rôles et des missions, et veille à l’évolution de l’organisation en fonction des besoins des freelances et des missions."
+Le Cercle du Collectif assure la gouvernance stratégique, la coordination des rôles et des missions, et veille à l’évolution de l’organisation en fonction des besoins des freelances et des missions. Il veille à ce que les membres de l'organisation et les clients soient satisfaits. Il veille aussi à ce que la pratique du mob programming soit mis en avant.
 
 ### Responsabilités
 - Stratégie globale : Vision, objectifs à long terme.
-- Gestion des missions : Coordination des projets et des rôles.
-- Gouvernance : Prise de décision collective et gestion des tensions.
-- Communication : Transparence et partage d’informations.
-- Gestion administrative et financière : Facturation, répartition des revenus.
-- Suivi et évolution : Performance, état de l’art, veille.
 - Cohésion interne : Bien-être et culture du collectif.
+- Création et répartition des rôles
+- Création et répartition des cercles
